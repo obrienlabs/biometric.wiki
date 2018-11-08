@@ -15,6 +15,8 @@ Older system : https://obrienlabs.atlassian.net/projects/BIOM/issues/BIOM-2?filt
 - XML extract
 - Dual HRM capture on iOS app for exercise alerts
 
+- iOS 5-12 client - dual HRM tracking during run
+https://1.bp.blogspot.com/-R-lHEuQMcIA/W-Q9eLQAv4I/AAAAAAAP5qM/dGwu58Ha2ZIwlIM4fGvxlAJYUcowp9TEQCLcBGAs/s1600/20181004_run_dual_IMG_0167.PNG
 
 Capturing sensor data during user activity - running
 ![](https://3.bp.blogspot.com/-MlZDWgSVVA0/W-Q4PRi2xXI/AAAAAAAP5pI/wX4baLMAQUsZQZqbwKKqnj_qP026Y6KagCLcBGAs/s1600/IMG_20171203_1832057.jpg)
