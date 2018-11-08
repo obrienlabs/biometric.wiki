@@ -5,6 +5,7 @@ Bluetooth 4 LE Mobile Rest client on iOS 12/3 with a backend JAX-RS JPA 2 Java c
 - Derived metric capture - Geohash, speed
 
 # JIRAs
+Current system : https://github.com/obrienlabs/biometric/issues
 Older system : https://obrienlabs.atlassian.net/projects/BIOM/issues/BIOM-2?filter=allopenissues
 
 # Features
@@ -12,6 +13,8 @@ Older system : https://obrienlabs.atlassian.net/projects/BIOM/issues/BIOM-2?filt
 - KML google earth extract
 - CSV extract
 - XML extract
+- Dual HRM capture on iOS app for exercise alerts
+
 
 Capturing sensor data during user activity - running
 ![](https://3.bp.blogspot.com/-MlZDWgSVVA0/W-Q4PRi2xXI/AAAAAAAP5pI/wX4baLMAQUsZQZqbwKKqnj_qP026Y6KagCLcBGAs/s1600/IMG_20171203_1832057.jpg)
