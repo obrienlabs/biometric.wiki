@@ -13,5 +13,15 @@ Older system : https://obrienlabs.atlassian.net/projects/BIOM/issues/BIOM-2?filt
 - CSV extract
 - XML extract
 
+Capturing sensor data during user activity
+![](https://3.bp.blogspot.com/-MlZDWgSVVA0/W-Q4PRi2xXI/AAAAAAAP5pI/wX4baLMAQUsZQZqbwKKqnj_qP026Y6KagCLcBGAs/s1600/IMG_20171203_1832057.jpg)
+
+Live user tracking - in Cancun during a run
+![](https://3.bp.blogspot.com/-Eo-QQ5iOEnc/W-Q4DUnxtRI/AAAAAAAP5pA/j9XSYPpN9SwbutV9UVbsddMpUEI2BgoJACLcBGAs/s1600/_2014-06-24%2B22.03.33.png)
+
+Google Earth view - KML extract
+http://biometric.elasticbeanstalk.com/FrontController?action=kml&u=201811075
 ![](https://2.bp.blogspot.com/-s93l8bum8EI/W-Q396JeS-I/AAAAAAAP5o4/oFdtvpSYECAP0a96Z2Pz_uLyrFZSwvRFwCLcBGAs/s1600/201811075_roller_google_earth.png)
+
+
 
