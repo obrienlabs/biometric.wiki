@@ -4,6 +4,9 @@ Bluetooth 4 LE Mobile Rest client on iOS 12/3 with a backend JAX-RS JPA 2 Java c
 - Additional device capture - 2 HRM bluetooth LE metrics - 2A37
 - Derived metric capture - Geohash, speed
 
+# swagger
+http://biometric.elasticbeanstalk.com/rest/read/json/latest/20190119
+
 # JIRAs
 Current system : https://github.com/obrienlabs/biometric/issues
 Older system : https://obrienlabs.atlassian.net/projects/BIOM/issues/BIOM-2?filter=allopenissues
